@@ -1,6 +1,6 @@
 # Overview
 This project is intended to provide a smart spice rack implementation for a household. The motivation behind this project came from personal experiences I have had. In my household I do a lot of cooking and find when meal planning every week it is easy to forget to check whether I have enough of the spices I need to make certain recipes. The idea is for this project to provide a way monitor spice levels and allow you to send a simple query to determine if you need to pick up any more spices before you go to the grocery store next. This hopefully can help avoid the situations where you run out in the middle of cooking and have to make that annoying additional trip to the grocery store. This project will use many of the concepts we learned over the Advanced Embedded Linux Development series. It will utilize the Beaglebone black as the embedded Linux system which will perform the monitoring of the spice levels through a weight sensor which will communicate with Beaglebone. There will be a user space application which collects the data from the driver and organizes it. When user queries for the information the user space application will transmit it.
-![image](https://github.com/cu-ecen-aeld/final-project-geoffreyjensen6/assets/123145400/6a1d4c64-5e6a-4aa2-ae07-82317faef074)
+![image](https://github.com/cu-ecen-aeld/final-project-geoffreyjensen6/assets/123145400/019d2149-a084-4f67-b7ba-d65d0092b721)
 
 
 
@@ -37,7 +37,9 @@ Will utilize https://github.com/cu-ecen-5013/buildroot-assignments-base repo fro
 # Source Code Organization
 Buildroot Repository will be hosted at https://github.com/cu-ecen-aeld/final-project-geoffreyjensen6
 
-Requesting 2 additional repositories (Not yet Created). One for the user space application and an additional repository for device driver development for the FSRs.
+FSR Driver Repository is hosted at https://github.com/geoffreyjensen6/final-project-fsr-driver
+
+Spice Rack Application Repository is hosted at https://github.com/geoffreyjensen6/final-project-spice-rack-app
 
 ## Team project members:
 Product Owner: Geoffrey Jensen
