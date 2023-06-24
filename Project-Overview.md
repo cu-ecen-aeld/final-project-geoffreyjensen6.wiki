@@ -18,18 +18,25 @@ Link to HX711.c Source file in Linus Torvalds git: https://github.com/torvalds/l
 Link to HX711 Device Tree Format: https://github.com/torvalds/linux/blob/master/Documentation/devicetree/bindings/iio/adc/avia-hx711.yaml
 
 # Previously Discussed Content
-Previously course content which will be utilized in this project is primarily some of the code from the aesdsocket implementation assignments. The intent is that this will help serve as the TCP socket server to handle requests from end user when a query is submitted.
+Previously course content utilized in this project is primarily some of the code from the aesdsocket implementation assignments. This will help serve as the TCP socket server to handle requests from end user when a query is submitted.
 
-Additionally some of the concepts that were covered through the course series that will be included in this project include
-* File I/O
-* Interrupts
-* Sockets
+Additionally some of the concepts that were covered through the course series that are included in this project include
+* File I/O (Reading, Writing, Seeking)
+* Timers
+* Threading
 * Mutexes
+* Signals and Signal Handlers
+* Sockets
+* Daemons
 * Device Driver Development, Loading, and Interactions
 * Developing and including custom buildroot packages
+* Bootloaders
+* Device Trees
 
 # New Content
-Currently the only new content that I am aware will be needed for this project includes some items that were discussed in Week 1 lectures like Bootloaders and Device Trees. 
+The new content needed for this project that was not covered in the previous courses or this one is
+* Working with GPIOs in Linux (both from a driver perspective and from /sys/class/gpio)
+* Platform Device Drivers (Covered briefly in Chapter 9 of MELP)
 
 # Shared Material
 Will utilize https://github.com/cu-ecen-5013/buildroot-assignments-base repo from previous semesters and the information on this repo Wiki pages in order to create buildroot environment and get it working for the BeagleBone. It will not utilize any additional previous content at this time.
