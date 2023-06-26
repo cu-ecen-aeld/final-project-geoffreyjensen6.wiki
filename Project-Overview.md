@@ -57,3 +57,6 @@ Scrum Master: Dan Walkes and TAs
 
 # Schedule Page
 https://github.com/users/geoffreyjensen6/projects/1/views/1
+
+# Student Video Demos
+https://github.com/cu-ecen-aeld/final-project-geoffreyjensen6/wiki/Geoffrey-Jensen's-Final-Project-Video
